@@ -1,0 +1,60 @@
+﻿<Window x:Class="ManagerClient.Tafrit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:HamburgerMenu="clr-namespace:HamburgerMenu;assembly=HamburgerMenu"
+        Title="מתמובן - ניהול" Height="750" Width="1200" WindowState="Maximized">
+
+    <Grid Background="#F8F9FF">
+      
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Background="White" CornerRadius="40,0,0,40" Margin="0,20,0,20">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="20" Opacity="0.1"/>
+                </Border.Effect>
+
+                <Grid>
+                    <DockPanel VerticalAlignment="Top" Margin="30,30,50,0">
+                        <TextBlock x:Name="txtPageTitle" Text="מתמובן | ניהול 🚀" 
+                                   FontSize="36" FontWeight="Black" 
+                                   HorizontalAlignment="Right" DockPanel.Dock="Right">
+                            <TextBlock.Foreground>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                    <GradientStop Color="#4158D0" Offset="0"/>
+                                    <GradientStop Color="#C850C0" Offset="0.5"/>
+                                    <GradientStop Color="#FFCC70" Offset="1"/>
+                                </LinearGradientBrush>
+                            </TextBlock.Foreground>
+                            <TextBlock.Effect>
+                                <DropShadowEffect BlurRadius="5" Opacity="0.2" ShadowDepth="1"/>
+                            </TextBlock.Effect>
+                        </TextBlock>
+                    </DockPanel>
+
+                    <Frame x:Name="frame1" Margin="30,110,30,30" NavigationUIVisibility="Hidden" />
+                </Grid>
+            </Border>
+
+            <HamburgerMenu:HamburgerMenu x:Name="Hamburger" Grid.Column="1" 
+                                         FlowDirection="RightToLeft" 
+                                         Background="Transparent" 
+                                         MenuIconColor="#4158D0" 
+                                         SelectionIndicatorColor="#FFCC70" 
+                                         MenuItemForeground="#4158D0"
+                                         Width="250" FontSize="18">
+
+                <HamburgerMenu:HamburgerMenuItem x:Name="Dashboard" Text="🏠בית" Selected="Home_Selected" />
+               
+                <HamburgerMenu:HamburgerMenuItem x:Name="Delete" Text="מחיקת נושא\תת נושא\תבנית" Selected="Delete_Selected" />
+
+                <HamburgerMenu:HamburgerMenuItem x:Name="Exit" Text="🚪התנתקות"  />
+
+            </HamburgerMenu:HamburgerMenu>
+        </Grid>
+    </Grid>
+</Window>

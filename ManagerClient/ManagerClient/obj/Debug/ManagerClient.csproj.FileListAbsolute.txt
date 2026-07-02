@@ -1,0 +1,395 @@
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerC.D0688178.Up2Date
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+C:\Users\Owner\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ShowTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ShowTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+C:\Users\מורה\Desktop\MathMoveOn0405\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Delete.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Delete.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard1.baml
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard1.g.cs
+D:\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard1.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Delete.baml
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Dashboard1.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ManagerClient\ManagerClient\obj\Debug\Delete.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard1.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Delete.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard1.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Delete.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe.config
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard1.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Delete.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Dashboard1.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Delete.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerC.D0688178.Up2Date
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+C:\Users\User\Desktop\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+D:\MathMoveOn1705_\ManagerClient\ManagerClient\obj\Debug\ManagerC.D0688178.Up2Date
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard1.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Delete.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard1.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Delete.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerC.D0688178.Up2Date
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+C:\Users\Owner\Desktop\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe.config
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ManagerClient.exe
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ManagerClient.pdb
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\HamburgerMenu.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\Xceed.Wpf.Toolkit.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.AssemblyReference.cache
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe.config
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTopic.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard1.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Delete.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\MainWindow.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Tafrit.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddSubTopic.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTavnit.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTopic.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Dashboard1.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Delete.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\MainWindow.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\Tafrit.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\VariableControl.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\App.g.cs
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.cache
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient_MarkupCompile.lref
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\AddTavnit.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\VariableControl.baml
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.g.resources
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.Properties.Resources.resources
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.GenerateResource.cache
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.csproj.CoreCompileInputs.cache
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerC.D0688178.Up2Date
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.exe
+D:\עדן\MathMoveOn סופי\ManagerClient\ManagerClient\obj\Debug\ManagerClient.pdb

@@ -1,0 +1,1275 @@
+<?xml version="1.0" encoding="utf-8"?>
+<wsdl:definitions xmlns:wsam="http://www.w3.org/2007/05/addressing/metadata" xmlns:wsx="http://schemas.xmlsoap.org/ws/2004/09/mex" xmlns:wsap="http://schemas.xmlsoap.org/ws/2004/08/addressing/policy" xmlns:msc="http://schemas.microsoft.com/ws/2005/12/wsdl/contract" xmlns:wsp="http://schemas.xmlsoap.org/ws/2004/09/policy" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:soap="http://schemas.xmlsoap.org/wsdl/soap/" xmlns:wsu="http://docs.oasis-open.org/wss/2004/01/oasis-200401-wss-wssecurity-utility-1.0.xsd" xmlns:soap12="http://schemas.xmlsoap.org/wsdl/soap12/" xmlns:soapenc="http://schemas.xmlsoap.org/soap/encoding/" xmlns:tns="http://tempuri.org/" xmlns:wsa10="http://www.w3.org/2005/08/addressing" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsa="http://schemas.xmlsoap.org/ws/2004/08/addressing" name="MathHelpService" targetNamespace="http://tempuri.org/" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl/">
+  <wsdl:types>
+    <xsd:schema targetNamespace="http://tempuri.org/Imports">
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/MathHelpService/?xsd=xsd0" namespace="http://tempuri.org/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/MathHelpService/?xsd=xsd1" namespace="http://schemas.microsoft.com/2003/10/Serialization/" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/MathHelpService/?xsd=xsd2" namespace="http://schemas.datacontract.org/2004/07/Model" />
+      <xsd:import schemaLocation="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/MathHelpService/?xsd=xsd3" namespace="http://schemas.microsoft.com/2003/10/Serialization/Arrays" />
+    </xsd:schema>
+  </wsdl:types>
+  <wsdl:message name="Imathhelpservice_SaveImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImage" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_SaveImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:SaveImageResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DoubleTopics_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoubleTopics" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DoubleTopics_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoubleTopicsResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetProgressByStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetProgressByStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetProgressByStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetProgressByStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudentScore_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentScore" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudentScore_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentScoreResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DeleteStudentPartially_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteStudentPartially" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DeleteStudentPartially_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteStudentPartiallyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetStudentNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStudentNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetStudentNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStudentNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_HasDoubleUsers_InputMessage">
+    <wsdl:part name="parameters" element="tns:HasDoubleUsers" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_HasDoubleUsers_OutputMessage">
+    <wsdl:part name="parameters" element="tns:HasDoubleUsersResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CheckStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:CheckStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CheckStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CheckStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudentincurrentSignIn_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentincurrentSignIn" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudentincurrentSignIn_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentincurrentSignInResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllStudentsubtopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllStudentsubtopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllStudentsubtopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllStudentsubtopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewStudentsubtopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewStudentsubtopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewStudentsubtopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewStudentsubtopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudentsubtopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentsubtopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudentsubtopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentsubtopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteStudentsubtopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteStudentsubtopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteStudentsubtopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteStudentsubtopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudentsubtopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentsubtopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudentsubtopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentsubtopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetStudentsubtopicNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStudentsubtopicNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetStudentsubtopicNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStudentsubtopicNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewStudentTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewStudentTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewStudentTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewStudentTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudentTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateStudentTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateStudentTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteStudentTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteStudentTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteStudentTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteStudentTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudentTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindStudentTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindStudentTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetStudentTargilNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetStudentTargilNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetStudentTargilNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetStudentTargilNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewSubTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewSubTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewSubTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewSubTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateSubTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateSubTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateSubTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateSubTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteSubTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteSubTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteSubTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteSubTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindSubTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindSubTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindSubTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindSubTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllSubTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllSubTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllSubTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllSubTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DeleteSubTopicPartially_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteSubTopicPartially" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DeleteSubTopicPartially_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteSubTopicPartiallyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetSubTopicNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubTopicNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetSubTopicNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetSubTopicNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllSubTopicForTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllSubTopicForTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllSubTopicForTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllSubTopicForTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DoubleSubTopics_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoubleSubTopics" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DoubleSubTopics_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoubleSubTopicsResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddNewTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddNewTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTargil_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindTargil" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTargil_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindTargilResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTargilNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTargilNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTargilNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTargilNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTAvnitForSubTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTAvnitForSubTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTAvnitForSubTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTAvnitForSubTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_MakeTargilFromTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:MakeTargilFromTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_MakeTargilFromTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:MakeTargilFromTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTavnitNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTavnitNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTavnitNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTavnitNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DoubleTavnit_InputMessage">
+    <wsdl:part name="parameters" element="tns:DoubleTavnit" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DoubleTavnit_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DoubleTavnitResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetVariables_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetVariables" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetVariables_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetVariablesResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindSubTopicByName_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindSubTopicByName" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindSubTopicByName_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindSubTopicByNameResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddTavnitRange_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTavnitRange" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddTavnitRange_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTavnitRangeResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTavnitRange_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTavnitRange" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTavnitRange_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTavnitRangeResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTavnitRange_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTavnitRange" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTavnitRange_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTavnitRangeResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTavnitRange_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTavnitRange" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTavnitRange_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTavnitRangeResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTavnitRange_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindTavnitRange" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTavnitRange_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindTavnitRangeResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTavnitRangeNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTavnitRangeNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTavnitRangeNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTavnitRangeNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTopicForStudent_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTopicForStudent" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTopicForStudent_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTopicForStudentResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:AddTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_AddTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:AddTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTopicByKita_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTopicByKita" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTopicByKita_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTopicByKitaResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_UpdateTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:UpdateTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_CompletelyDeleteTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:CompletelyDeleteTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:FindTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_FindTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:FindTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTopic_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTopic" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetAllTopic_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetAllTopicResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DeleteTopicPartially_InputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTopicPartially" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_DeleteTopicPartially_OutputMessage">
+    <wsdl:part name="parameters" element="tns:DeleteTopicPartiallyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTopicNextKey_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetTopicNextKey" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetTopicNextKey_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetTopicNextKeyResponse" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetImage_InputMessage">
+    <wsdl:part name="parameters" element="tns:GetImage" />
+  </wsdl:message>
+  <wsdl:message name="Imathhelpservice_GetImage_OutputMessage">
+    <wsdl:part name="parameters" element="tns:GetImageResponse" />
+  </wsdl:message>
+  <wsdl:portType name="Imathhelpservice">
+    <wsdl:operation name="SaveImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/SaveImage" message="tns:Imathhelpservice_SaveImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/SaveImageResponse" message="tns:Imathhelpservice_SaveImage_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DoubleTopics">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/DoubleTopics" message="tns:Imathhelpservice_DoubleTopics_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/DoubleTopicsResponse" message="tns:Imathhelpservice_DoubleTopics_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddNewStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewStudent" message="tns:Imathhelpservice_AddNewStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewStudentResponse" message="tns:Imathhelpservice_AddNewStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudent" message="tns:Imathhelpservice_UpdateStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentResponse" message="tns:Imathhelpservice_UpdateStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetProgressByStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetProgressByStudent" message="tns:Imathhelpservice_GetProgressByStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetProgressByStudentResponse" message="tns:Imathhelpservice_GetProgressByStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudentScore">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentScore" message="tns:Imathhelpservice_UpdateStudentScore_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentScoreResponse" message="tns:Imathhelpservice_UpdateStudentScore_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudent" message="tns:Imathhelpservice_CompletelyDeleteStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentResponse" message="tns:Imathhelpservice_CompletelyDeleteStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudent" message="tns:Imathhelpservice_FindStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentResponse" message="tns:Imathhelpservice_FindStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllStudent" message="tns:Imathhelpservice_GetAllStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllStudentResponse" message="tns:Imathhelpservice_GetAllStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteStudentPartially">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/DeleteStudentPartially" message="tns:Imathhelpservice_DeleteStudentPartially_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/DeleteStudentPartiallyResponse" message="tns:Imathhelpservice_DeleteStudentPartially_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStudentNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetStudentNextKey" message="tns:Imathhelpservice_GetStudentNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetStudentNextKeyResponse" message="tns:Imathhelpservice_GetStudentNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="HasDoubleUsers">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/HasDoubleUsers" message="tns:Imathhelpservice_HasDoubleUsers_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/HasDoubleUsersResponse" message="tns:Imathhelpservice_HasDoubleUsers_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CheckStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CheckStudent" message="tns:Imathhelpservice_CheckStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CheckStudentResponse" message="tns:Imathhelpservice_CheckStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindStudentincurrentSignIn">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentincurrentSignIn" message="tns:Imathhelpservice_FindStudentincurrentSignIn_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentincurrentSignInResponse" message="tns:Imathhelpservice_FindStudentincurrentSignIn_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllStudentsubtopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllStudentsubtopic" message="tns:Imathhelpservice_GetAllStudentsubtopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllStudentsubtopicResponse" message="tns:Imathhelpservice_GetAllStudentsubtopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddNewStudentsubtopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewStudentsubtopic" message="tns:Imathhelpservice_AddNewStudentsubtopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewStudentsubtopicResponse" message="tns:Imathhelpservice_AddNewStudentsubtopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudentsubtopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentsubtopic" message="tns:Imathhelpservice_UpdateStudentsubtopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentsubtopicResponse" message="tns:Imathhelpservice_UpdateStudentsubtopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteStudentsubtopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentsubtopic" message="tns:Imathhelpservice_CompletelyDeleteStudentsubtopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentsubtopicResponse" message="tns:Imathhelpservice_CompletelyDeleteStudentsubtopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindStudentsubtopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentsubtopic" message="tns:Imathhelpservice_FindStudentsubtopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentsubtopicResponse" message="tns:Imathhelpservice_FindStudentsubtopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStudentsubtopicNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetStudentsubtopicNextKey" message="tns:Imathhelpservice_GetStudentsubtopicNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetStudentsubtopicNextKeyResponse" message="tns:Imathhelpservice_GetStudentsubtopicNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddNewStudentTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewStudentTargil" message="tns:Imathhelpservice_AddNewStudentTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewStudentTargilResponse" message="tns:Imathhelpservice_AddNewStudentTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudentTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentTargil" message="tns:Imathhelpservice_UpdateStudentTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateStudentTargilResponse" message="tns:Imathhelpservice_UpdateStudentTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteStudentTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentTargil" message="tns:Imathhelpservice_CompletelyDeleteStudentTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentTargilResponse" message="tns:Imathhelpservice_CompletelyDeleteStudentTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindStudentTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentTargil" message="tns:Imathhelpservice_FindStudentTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindStudentTargilResponse" message="tns:Imathhelpservice_FindStudentTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetStudentTargilNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetStudentTargilNextKey" message="tns:Imathhelpservice_GetStudentTargilNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetStudentTargilNextKeyResponse" message="tns:Imathhelpservice_GetStudentTargilNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddNewSubTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewSubTopic" message="tns:Imathhelpservice_AddNewSubTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewSubTopicResponse" message="tns:Imathhelpservice_AddNewSubTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSubTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateSubTopic" message="tns:Imathhelpservice_UpdateSubTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateSubTopicResponse" message="tns:Imathhelpservice_UpdateSubTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteSubTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteSubTopic" message="tns:Imathhelpservice_CompletelyDeleteSubTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteSubTopicResponse" message="tns:Imathhelpservice_CompletelyDeleteSubTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindSubTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindSubTopic" message="tns:Imathhelpservice_FindSubTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindSubTopicResponse" message="tns:Imathhelpservice_FindSubTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSubTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllSubTopic" message="tns:Imathhelpservice_GetAllSubTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllSubTopicResponse" message="tns:Imathhelpservice_GetAllSubTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSubTopicPartially">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/DeleteSubTopicPartially" message="tns:Imathhelpservice_DeleteSubTopicPartially_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/DeleteSubTopicPartiallyResponse" message="tns:Imathhelpservice_DeleteSubTopicPartially_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetSubTopicNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetSubTopicNextKey" message="tns:Imathhelpservice_GetSubTopicNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetSubTopicNextKeyResponse" message="tns:Imathhelpservice_GetSubTopicNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSubTopicForTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllSubTopicForTopic" message="tns:Imathhelpservice_GetAllSubTopicForTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllSubTopicForTopicResponse" message="tns:Imathhelpservice_GetAllSubTopicForTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DoubleSubTopics">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/DoubleSubTopics" message="tns:Imathhelpservice_DoubleSubTopics_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/DoubleSubTopicsResponse" message="tns:Imathhelpservice_DoubleSubTopics_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddNewTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewTargil" message="tns:Imathhelpservice_AddNewTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddNewTargilResponse" message="tns:Imathhelpservice_AddNewTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTargil" message="tns:Imathhelpservice_UpdateTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTargilResponse" message="tns:Imathhelpservice_UpdateTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTargil" message="tns:Imathhelpservice_CompletelyDeleteTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTargilResponse" message="tns:Imathhelpservice_CompletelyDeleteTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindTargil">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindTargil" message="tns:Imathhelpservice_FindTargil_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindTargilResponse" message="tns:Imathhelpservice_FindTargil_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTargilNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetTargilNextKey" message="tns:Imathhelpservice_GetTargilNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetTargilNextKeyResponse" message="tns:Imathhelpservice_GetTargilNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTAvnitForSubTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTAvnitForSubTopic" message="tns:Imathhelpservice_GetAllTAvnitForSubTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTAvnitForSubTopicResponse" message="tns:Imathhelpservice_GetAllTAvnitForSubTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTavnit" message="tns:Imathhelpservice_GetAllTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTavnitResponse" message="tns:Imathhelpservice_GetAllTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="MakeTargilFromTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/MakeTargilFromTavnit" message="tns:Imathhelpservice_MakeTargilFromTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/MakeTargilFromTavnitResponse" message="tns:Imathhelpservice_MakeTargilFromTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddTavnit" message="tns:Imathhelpservice_AddTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddTavnitResponse" message="tns:Imathhelpservice_AddTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTavnit" message="tns:Imathhelpservice_UpdateTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTavnitResponse" message="tns:Imathhelpservice_UpdateTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTavnit" message="tns:Imathhelpservice_CompletelyDeleteTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTavnitResponse" message="tns:Imathhelpservice_CompletelyDeleteTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindTavnit" message="tns:Imathhelpservice_FindTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindTavnitResponse" message="tns:Imathhelpservice_FindTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTavnitNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetTavnitNextKey" message="tns:Imathhelpservice_GetTavnitNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetTavnitNextKeyResponse" message="tns:Imathhelpservice_GetTavnitNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DoubleTavnit">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/DoubleTavnit" message="tns:Imathhelpservice_DoubleTavnit_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/DoubleTavnitResponse" message="tns:Imathhelpservice_DoubleTavnit_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetVariables">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetVariables" message="tns:Imathhelpservice_GetVariables_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetVariablesResponse" message="tns:Imathhelpservice_GetVariables_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindSubTopicByName">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindSubTopicByName" message="tns:Imathhelpservice_FindSubTopicByName_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindSubTopicByNameResponse" message="tns:Imathhelpservice_FindSubTopicByName_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTavnitRange">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddTavnitRange" message="tns:Imathhelpservice_AddTavnitRange_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddTavnitRangeResponse" message="tns:Imathhelpservice_AddTavnitRange_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTavnitRange">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTavnitRange" message="tns:Imathhelpservice_GetAllTavnitRange_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTavnitRangeResponse" message="tns:Imathhelpservice_GetAllTavnitRange_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTavnitRange">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTavnitRange" message="tns:Imathhelpservice_UpdateTavnitRange_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTavnitRangeResponse" message="tns:Imathhelpservice_UpdateTavnitRange_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTavnitRange">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTavnitRange" message="tns:Imathhelpservice_CompletelyDeleteTavnitRange_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTavnitRangeResponse" message="tns:Imathhelpservice_CompletelyDeleteTavnitRange_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindTavnitRange">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindTavnitRange" message="tns:Imathhelpservice_FindTavnitRange_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindTavnitRangeResponse" message="tns:Imathhelpservice_FindTavnitRange_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTavnitRangeNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetTavnitRangeNextKey" message="tns:Imathhelpservice_GetTavnitRangeNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetTavnitRangeNextKeyResponse" message="tns:Imathhelpservice_GetTavnitRangeNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTopicForStudent">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTopicForStudent" message="tns:Imathhelpservice_GetAllTopicForStudent_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTopicForStudentResponse" message="tns:Imathhelpservice_GetAllTopicForStudent_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="AddTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/AddTopic" message="tns:Imathhelpservice_AddTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/AddTopicResponse" message="tns:Imathhelpservice_AddTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTopicByKita">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTopicByKita" message="tns:Imathhelpservice_GetAllTopicByKita_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTopicByKitaResponse" message="tns:Imathhelpservice_GetAllTopicByKita_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTopic" message="tns:Imathhelpservice_UpdateTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/UpdateTopicResponse" message="tns:Imathhelpservice_UpdateTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTopic" message="tns:Imathhelpservice_CompletelyDeleteTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/CompletelyDeleteTopicResponse" message="tns:Imathhelpservice_CompletelyDeleteTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="FindTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/FindTopic" message="tns:Imathhelpservice_FindTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/FindTopicResponse" message="tns:Imathhelpservice_FindTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTopic">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTopic" message="tns:Imathhelpservice_GetAllTopic_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetAllTopicResponse" message="tns:Imathhelpservice_GetAllTopic_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTopicPartially">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/DeleteTopicPartially" message="tns:Imathhelpservice_DeleteTopicPartially_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/DeleteTopicPartiallyResponse" message="tns:Imathhelpservice_DeleteTopicPartially_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetTopicNextKey">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetTopicNextKey" message="tns:Imathhelpservice_GetTopicNextKey_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetTopicNextKeyResponse" message="tns:Imathhelpservice_GetTopicNextKey_OutputMessage" />
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <wsdl:input wsaw:Action="http://tempuri.org/Imathhelpservice/GetImage" message="tns:Imathhelpservice_GetImage_InputMessage" />
+      <wsdl:output wsaw:Action="http://tempuri.org/Imathhelpservice/GetImageResponse" message="tns:Imathhelpservice_GetImage_OutputMessage" />
+    </wsdl:operation>
+  </wsdl:portType>
+  <wsdl:binding name="BasicHttpBinding_Imathhelpservice" type="tns:Imathhelpservice">
+    <soap:binding transport="http://schemas.xmlsoap.org/soap/http" />
+    <wsdl:operation name="SaveImage">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/SaveImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DoubleTopics">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/DoubleTopics" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddNewStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddNewStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetProgressByStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetProgressByStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudentScore">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateStudentScore" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteStudentPartially">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/DeleteStudentPartially" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStudentNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetStudentNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="HasDoubleUsers">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/HasDoubleUsers" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CheckStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CheckStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindStudentincurrentSignIn">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindStudentincurrentSignIn" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllStudentsubtopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllStudentsubtopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddNewStudentsubtopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddNewStudentsubtopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudentsubtopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateStudentsubtopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteStudentsubtopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentsubtopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindStudentsubtopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindStudentsubtopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStudentsubtopicNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetStudentsubtopicNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddNewStudentTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddNewStudentTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateStudentTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateStudentTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteStudentTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteStudentTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindStudentTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindStudentTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetStudentTargilNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetStudentTargilNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddNewSubTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddNewSubTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateSubTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateSubTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteSubTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteSubTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindSubTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindSubTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSubTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllSubTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteSubTopicPartially">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/DeleteSubTopicPartially" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetSubTopicNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetSubTopicNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllSubTopicForTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllSubTopicForTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DoubleSubTopics">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/DoubleSubTopics" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddNewTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddNewTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindTargil">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindTargil" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTargilNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetTargilNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTAvnitForSubTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllTAvnitForSubTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="MakeTargilFromTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/MakeTargilFromTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTavnitNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetTavnitNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DoubleTavnit">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/DoubleTavnit" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetVariables">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetVariables" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindSubTopicByName">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindSubTopicByName" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTavnitRange">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddTavnitRange" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTavnitRange">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllTavnitRange" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTavnitRange">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateTavnitRange" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTavnitRange">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteTavnitRange" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindTavnitRange">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindTavnitRange" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTavnitRangeNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetTavnitRangeNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTopicForStudent">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllTopicForStudent" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="AddTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/AddTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTopicByKita">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllTopicByKita" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="UpdateTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/UpdateTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="CompletelyDeleteTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/CompletelyDeleteTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="FindTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/FindTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetAllTopic">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetAllTopic" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="DeleteTopicPartially">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/DeleteTopicPartially" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetTopicNextKey">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetTopicNextKey" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+    <wsdl:operation name="GetImage">
+      <soap:operation soapAction="http://tempuri.org/Imathhelpservice/GetImage" style="document" />
+      <wsdl:input>
+        <soap:body use="literal" />
+      </wsdl:input>
+      <wsdl:output>
+        <soap:body use="literal" />
+      </wsdl:output>
+    </wsdl:operation>
+  </wsdl:binding>
+  <wsdl:service name="MathHelpService">
+    <wsdl:port name="BasicHttpBinding_Imathhelpservice" binding="tns:BasicHttpBinding_Imathhelpservice">
+      <soap:address location="http://localhost:8733/Design_Time_Addresses/WcfServiceLibrary1/MathHelpService/" />
+    </wsdl:port>
+  </wsdl:service>
+</wsdl:definitions>

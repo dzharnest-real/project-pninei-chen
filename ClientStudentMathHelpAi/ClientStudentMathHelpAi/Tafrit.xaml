@@ -1,0 +1,69 @@
+﻿<Window x:Class="ClientStudentMathHelpAi.Tafrit"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:HamburgerMenu="clr-namespace:HamburgerMenu;assembly=HamburgerMenu"
+        Title="Math Attack" Height="750" Width="1200" WindowState="Maximized">
+
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#4158D0" Offset="0"/>
+                <GradientStop Color="#C850C0" Offset="0.5"/>
+                <GradientStop Color="#FFCC70" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <Grid>
+            <Grid.ColumnDefinitions>
+                <ColumnDefinition Width="*" />
+                <ColumnDefinition Width="Auto" />
+            </Grid.ColumnDefinitions>
+
+            <Border Grid.Column="0" Background="White" CornerRadius="40,0,0,40" Margin="0,20,0,20">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="20" Opacity="0.1"/>
+                </Border.Effect>
+
+                <Grid>
+                    <DockPanel VerticalAlignment="Top" Margin="30,30,50,0" LastChildFill="False">
+                        <StackPanel DockPanel.Dock="Right" Orientation="Horizontal">
+
+                            <Border CornerRadius="12" Background="#F8F9FF" BorderBrush="#C850C0" BorderThickness="2" 
+                                    Width="150" Height="42" Margin="20,0">
+                                <ComboBox x:Name="comboGrades" Background="Transparent" BorderThickness="0"
+                                          Foreground="#4158D0" FontSize="17" FontWeight="Black"
+                                          VerticalContentAlignment="Center" HorizontalContentAlignment="Center"
+                                          FlowDirection="RightToLeft" SelectionChanged="comboGrades_SelectionChanged"
+                                          Cursor="Hand" HorizontalAlignment="Left" Width="146">
+                                    <ComboBoxItem Content="כיתה א" />
+                                    <ComboBoxItem Content="כיתה ב"/>
+                                    <ComboBoxItem Content="כיתה ג"/>
+                                    <ComboBoxItem Content="כיתה ד"/>
+                                </ComboBox>
+                            </Border>
+
+                            <TextBlock x:Name="txtPageTitle" Text=" שלום🚀" 
+                                       FontSize="32" FontWeight="Black" Foreground="#4158D0" 
+                                       VerticalAlignment="Center" />
+                        </StackPanel>
+                    </DockPanel>
+
+                    <Frame x:Name="frame1" Margin="30,110,30,30" NavigationUIVisibility="Hidden" Navigated="frame1_Navigated"/>
+                </Grid>
+            </Border>
+
+            <HamburgerMenu:HamburgerMenu x:Name="Hamburger" Grid.Column="1" 
+                                         FlowDirection="RightToLeft" 
+                                         Background="Transparent" 
+                                         MenuIconColor="White" 
+                                         SelectionIndicatorColor="#00FF88" 
+                                         MenuItemForeground="White"
+                                         Width="250" FontSize="18">
+
+                <HamburgerMenu:HamburgerMenuItem x:Name="Dashboard" Text="🏠  דף הבית" Selected="Dashboard_Selected" />
+                <HamburgerMenu:HamburgerMenuItem x:Name="Edit_Profile" Text="👤  הפרופיל שלי" Selected="Edit_Profile_Selected"/>
+                <HamburgerMenu:HamburgerMenuItem x:Name="Logout" Text="🚪יציאה מהמערכת" Selected="Logout_Selected"/>
+            </HamburgerMenu:HamburgerMenu>
+        </Grid>
+    </Grid>
+</Window>

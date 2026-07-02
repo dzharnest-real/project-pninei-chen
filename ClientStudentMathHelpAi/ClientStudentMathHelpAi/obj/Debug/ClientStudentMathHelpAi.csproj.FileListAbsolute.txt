@@ -1,0 +1,485 @@
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientSt.D8D84E11.Up2Date
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser2.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser3.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser2.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser3.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowBuildEnd.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowBuildEnd.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPractice.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSugTavnit.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.g.cs
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPractice.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSugTavnit.baml
+C:\Users\Owner\Desktop\eden\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Limud.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPractice.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTavnit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\UserTavnit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowBuildEnd.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser2.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser3.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Limud.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPractice.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTavnit.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\UserTavnit.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowBuildEnd.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser2.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser3.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+C:\Users\מורה\Desktop\MathMoveOn0405\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.baml
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.g.cs
+D:\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicControl.baml
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+C:\Users\מורה\Desktop\MathMoveOn\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientSt.D8D84E11.Up2Date
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.baml
+D:\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientSt.D8D84E11.Up2Date
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+C:\Users\User\Desktop\MathMoveOn1705_\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientSt.D8D84E11.Up2Date
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+C:\Users\Owner\Desktop\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe.config
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.exe
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ClientStudentMathHelpAi.pdb
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\HamburgerMenu.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Aero.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.Metro.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.AvalonDock.Themes.VS2010.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\Xceed.Wpf.Toolkit.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\cs-CZ\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\de\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\es\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\fr\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\hu\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\it\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ja-JP\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\nl-BE\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\pt-BR\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ro\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\ru\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\sv\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\bin\Debug\zh-Hans\Xceed.Wpf.AvalonDock.resources.dll
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.AssemblyReference.cache
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe.config
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Dashboard.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Edit_Profile.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\MainWindow.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeTargil.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StudentHome.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\SubTopicControl.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Tafrit.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\TopicCard.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser1.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowbuilduser4.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\WindowHagiga.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\Windowknissa.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\App.g.cs
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.cache
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi_MarkupCompile.lref
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\StartPracticeSubTopic.baml
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.g.resources
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.Properties.Resources.resources
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.GenerateResource.cache
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.csproj.CoreCompileInputs.cache
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientSt.D8D84E11.Up2Date
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.exe
+D:\עדן\MathMoveOn סופי\ClientStudentMathHelpAi\ClientStudentMathHelpAi\obj\Debug\ClientStudentMathHelpAi.pdb

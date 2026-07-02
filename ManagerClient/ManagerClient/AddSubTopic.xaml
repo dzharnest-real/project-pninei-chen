@@ -1,0 +1,51 @@
+﻿<Page x:Class= "ManagerClient.AddSubTopic"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+      Title="הוספת תת נושא">
+
+    <Grid VerticalAlignment="Center" HorizontalAlignment="Center">
+        <Border Background="White" CornerRadius="25" Padding="30" MinWidth="550">
+            <Border.Effect>
+                <DropShadowEffect BlurRadius="20" Opacity="0.1" ShadowDepth="4"/>
+            </Border.Effect>
+
+            <StackPanel FlowDirection="RightToLeft">
+                <TextBlock x:Name="txtTitle" Text="הוספת תת נושא חדש" FontSize="28" FontWeight="Black" 
+                           Foreground="#4158D0" Margin="0,0,0,20" HorizontalAlignment="Center"/>
+
+                <TextBlock x:Name="lblSelectTopic" Text="בחר נושא ראשי:" FontWeight="Bold" Margin="0,10,0,5" Visibility="Collapsed"/>
+                <ComboBox x:Name="comboTopics" Height="45" Margin="0,0,0,15" Visibility="Collapsed" 
+                          DisplayMemberPath="nameTopic" SelectionChanged="comboTopics_SelectionChanged"/>
+                
+                <StackPanel x:Name="panelCurrentTopic" Orientation="Horizontal" Margin="0,0,0,20" HorizontalAlignment="Center">
+                    <TextBlock Text="מוסיף עבור נושא: " FontSize="16"/>
+                    <TextBlock x:Name="topicNameDisplay" Text="" FontSize="16" FontWeight="Bold" Foreground="#C850C0"/>
+                </StackPanel>
+
+                <xctk:WatermarkTextBox Name="boxhachnesssubtopic" Height="45" Watermark="הכנס שם תת נושא (למשל: כפל ב-2)" 
+                                       FontSize="16" VerticalContentAlignment="Center" Margin="0,0,0,5"
+                                       TextChanged="boxhachnesssubtopic_TextChanged"/>
+                <TextBlock x:Name="sadehovanewsubtopic" Text="* שדה חובה" Foreground="Red" Visibility="Hidden" Margin="0,0,0,10"/>
+
+                                      <TextBlock x:Name="sadehovalevelsubtopic" Text="* חובה לבחור רמה" Foreground="Red" Visibility="Hidden" Margin="0,0,0,20"/>
+
+                <UniformGrid Columns="2">
+                    <Button Name="hossef" Content="➕ הוסף תת נושא" Height="50" Margin="5"
+                            Foreground="White" FontWeight="Bold" Cursor="Hand" Click="hossef_Click">
+                        <Button.Background>
+                            <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                <GradientStop Color="#4158D0" Offset="0"/>
+                                <GradientStop Color="#C850C0" Offset="0.5"/>
+                                <GradientStop Color="#FFCC70" Offset="1"/>
+                            </LinearGradientBrush>
+                        </Button.Background>
+                    </Button>
+
+                    <Button Name="siyem" Content="✅ סיימתי, לתבניות" Height="50" Margin="5"
+                            Background="#F0F2F5" FontWeight="Bold" Click="siyem_Click" IsEnabled="False"/>
+                </UniformGrid>
+            </StackPanel>
+        </Border>
+    </Grid>
+</Page>

@@ -1,0 +1,70 @@
+﻿<Page x:Class="ManagerClient.Dashboard"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="לוח בקרה">
+
+    <Grid Background="White">
+        <StackPanel VerticalAlignment="Center" HorizontalAlignment="Center">
+
+            <TextBlock Text=" מה תרצו להוסיף היום" FontSize="32" FontWeight="Black" 
+                       Foreground="#4158D0" Margin="0,0,0,40" HorizontalAlignment="Center"/>
+
+            <UniformGrid Columns="3" Width="900" Height="250">
+
+                <Button Click="AddTavnit_Click" Margin="15" Cursor="Hand">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border CornerRadius="20" Background="White" BorderBrush="#FFCC70" BorderThickness="1">
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="15" Opacity="0.1" ShadowDepth="2"/>
+                                </Border.Effect>
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock Text="📝" FontSize="50" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                                    <TextBlock Text="הוספת תבנית" FontSize="20" FontWeight="Bold" Foreground="#FFCC70" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="בניית שאלות ותרגילים" FontSize="12" Foreground="Gray" HorizontalAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+
+                <Button Click="AddSubTopic_Click" Margin="15" Cursor="Hand">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border CornerRadius="20" Background="White" BorderBrush="#C850C0" BorderThickness="1">
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="15" Opacity="0.1" ShadowDepth="2"/>
+                                </Border.Effect>
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock Text="📂" FontSize="50" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                                    <TextBlock Text="הוספת שלב" FontSize="20" FontWeight="Bold" Foreground="#C850C0" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="פירוט תתי-נושאים" FontSize="12" Foreground="Gray" HorizontalAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+
+               
+                
+                <Button Click="AddTopic_Click" Margin="15" Cursor="Hand">
+                    <Button.Template>
+                        <ControlTemplate TargetType="Button">
+                            <Border CornerRadius="20" Background="White" BorderBrush="#4158D0" BorderThickness="1">
+                                <Border.Effect>
+                                    <DropShadowEffect BlurRadius="15" Opacity="0.1" ShadowDepth="2"/>
+                                </Border.Effect>
+                                <StackPanel VerticalAlignment="Center">
+                                    <TextBlock Text="📚" FontSize="50" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+                                    <TextBlock Text="הוספת נושא" FontSize="20" FontWeight="Bold" Foreground="#4158D0" HorizontalAlignment="Center"/>
+                                    <TextBlock Text="יצירת קטגוריה חדשה" FontSize="12" Foreground="Gray" HorizontalAlignment="Center"/>
+                                </StackPanel>
+                            </Border>
+                        </ControlTemplate>
+                    </Button.Template>
+                </Button>
+
+            </UniformGrid>
+        </StackPanel>
+    </Grid>
+</Page>

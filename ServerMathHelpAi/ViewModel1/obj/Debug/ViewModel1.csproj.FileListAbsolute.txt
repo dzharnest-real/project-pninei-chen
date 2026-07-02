@@ -1,0 +1,45 @@
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.dll
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.pdb
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.Up2Date
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.dll
+C:\Users\Owner\Desktop\eden\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.pdb
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.dll
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.pdb
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\bin\Debug\Model.dll
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\bin\Debug\Model.pdb
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.AssemblyReference.cache
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CoreCompileInputs.cache
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.Up2Date
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.dll
+C:\Users\Owner\Desktop\‏‏eden - עותק\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.pdb
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.dll
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.pdb
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\Model.dll
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\Model.pdb
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.AssemblyReference.cache
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CoreCompileInputs.cache
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.dll
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.pdb
+D:\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.dll
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.pdb
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\Model.dll
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\bin\Debug\Model.pdb
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.AssemblyReference.cache
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CoreCompileInputs.cache
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CopyComplete
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.dll
+C:\Users\מורה\Desktop\MathMoveOn\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.pdb
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.dll
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\bin\Debug\ViewModel1.pdb
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\bin\Debug\Model.dll
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\bin\Debug\Model.pdb
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.AssemblyReference.cache
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CoreCompileInputs.cache
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.dll
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.pdb
+D:\MathMoveOn1705_\ServerMathHelpAi\ViewModel1\obj\Debug\ViewModel1.csproj.CopyComplete

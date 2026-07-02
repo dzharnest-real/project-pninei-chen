@@ -1,0 +1,99 @@
+﻿<Page x:Class="ClientStudentMathHelpAi.StartPracticeTargil"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      xmlns:xctk="http://schemas.xceed.com/wpf/xaml/toolkit"
+      Title="StartPracticeTargil">
+
+    <Grid>
+        <Grid.Background>
+            <LinearGradientBrush StartPoint="0,0" EndPoint="1,1">
+                <GradientStop Color="#4158D0" Offset="0"/>
+                <GradientStop Color="#C850C0" Offset="0.5"/>
+                <GradientStop Color="#FFCC70" Offset="1"/>
+            </LinearGradientBrush>
+        </Grid.Background>
+
+        <ScrollViewer VerticalScrollBarVisibility="Auto">
+            <Border Background="White" CornerRadius="30" Margin="40" Padding="30" 
+                MaxWidth="600" HorizontalAlignment="Center" VerticalAlignment="Center">
+                <Border.Effect>
+                    <DropShadowEffect BlurRadius="25" Color="Black" ShadowDepth="0" Opacity="0.3"/>
+                </Border.Effect>
+
+                <StackPanel>
+                    <Button x:Name="btnBack" Content="חזור ↩️" HorizontalAlignment="Left" VerticalAlignment="Top" 
+                            Margin="20" Width="100" Height="40" Background="#00FF88" Foreground="White"
+                            BorderThickness="0" Cursor="Hand" Click="btnBack_Click" Panel.ZIndex="1"/>
+
+                    <TextBlock Text="ההרפתקה שלי 🚀" FontSize="20" Foreground="#C850C0" 
+                               FontWeight="Bold" HorizontalAlignment="Center" Margin="0,0,0,10"/>
+
+                    <ProgressBar x:Name="pbProgress" Minimum="0" Maximum="9" Value="0" 
+                                 Height="15" Margin="0,0,0,30" Foreground="#C850C0"/>
+
+                    <Border Background="#F8F9FF" CornerRadius="20" Padding="30" Margin="0,0,0,30">
+                        <TextBlock x:Name="name" Text="כאן תופיע השאלה..." FontSize="45" 
+                                   FontWeight="Bold" Foreground="#1E293B" 
+                                   HorizontalAlignment="Center" TextAlignment="Center" 
+                                   TextWrapping="Wrap"/>
+                    </Border>
+
+                    <StackPanel Orientation="Horizontal" HorizontalAlignment="Center" Margin="0,0,0,20">
+                        <xctk:IntegerUpDown x:Name="answer" Width="140" Height="60" FontSize="32" 
+                                            Value="0" Background="White" BorderBrush="#C850C0" 
+                                            BorderThickness="3" VerticalContentAlignment="Center" 
+                                            HorizontalContentAlignment="Center"/>
+                        <TextBlock Name="tshuva"  Text="התשובה שלי:" FontSize="24" VerticalAlignment="Center" 
+                                   Margin="15,0,0,0" Foreground="#475569"/>
+                    </StackPanel>
+
+                    <Button x:Name="btnShowExplanation" Content="צריך עזרה? 💡" Click="btnShowExplanation_Click"
+                            Width="180" Height="45" FontSize="18" FontWeight="Bold" Margin="0,0,0,30"
+                            Cursor="Hand" Background="#4158D0" Foreground="White">
+                        <Button.Template>
+                            <ControlTemplate TargetType="Button">
+                                <Border Background="{TemplateBinding Background}" CornerRadius="20">
+                                    <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                </Border>
+                            </ControlTemplate>
+                        </Button.Template>
+                    </Button>
+
+                    <StackPanel>
+                        <Button x:Name="btnSave" Content="בדוק תשובה! ✨" Click="save_Click" 
+                                Width="250" Height="65" FontSize="24" FontWeight="Bold" 
+                                Cursor="Hand" Foreground="White">
+                            <Button.Background>
+                                <LinearGradientBrush StartPoint="0,0" EndPoint="1,0">
+                                    <GradientStop Color="#4158D0" Offset="0"/>
+                                    <GradientStop Color="#C850C0" Offset="0.5"/>
+                                    <GradientStop Color="#FFCC70" Offset="1"/>
+                                </LinearGradientBrush>
+                            </Button.Background>
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Background="{TemplateBinding Background}" CornerRadius="30">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+
+                        <Button x:Name="btnFinish" Content="סיום משימה! 🏆" Visibility="Collapsed" 
+                                Click="btnFinish_Click" Width="250" Height="65" 
+                                Background="#FFCC70" Foreground="Black" 
+                                FontSize="24" FontWeight="Bold" Cursor="Hand">
+                            <Button.Template>
+                                <ControlTemplate TargetType="Button">
+                                    <Border Background="{TemplateBinding Background}" CornerRadius="30">
+                                        <ContentPresenter HorizontalAlignment="Center" VerticalAlignment="Center"/>
+                                    </Border>
+                                </ControlTemplate>
+                            </Button.Template>
+                        </Button>
+                    </StackPanel>
+                </StackPanel>
+            </Border>
+        </ScrollViewer>
+    </Grid>
+</Page>
